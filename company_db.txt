@@ -1,0 +1,2 @@
+DEV_1,Marco,Verdi,20000.0,JAVA,New model,E_COMMERCE
+DEV_2,Pippo,Meluccio,20000.0,PYTHON,New supershop,E_COMMERCE
